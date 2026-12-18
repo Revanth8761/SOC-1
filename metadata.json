@@ -1,0 +1,6 @@
+{
+  "name": "SOC Threat Intelligence & IOC Correlation Dashboard",
+  "description": "Database-driven Security Operations Center (SOC) Threat Intelligence platform to collect, store, search, investigate, correlate, and visualize Indicators of Compromise (IOCs).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
